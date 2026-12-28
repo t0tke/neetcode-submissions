@@ -4,6 +4,10 @@
 
 ---
 
+## My interview preparation
+
+This repository records my data structures and algorithms practice while preparing for software engineering interviews. I use it as a learning log for problem-solving approaches, time and space complexity, and common algorithmic patterns. The submission history is synchronized automatically and may include multiple attempts at a problem.
+
 ## What is this?
 
 [NeetCode.io](https://neetcode.io) is a coding interview preparation platform featuring curated problems, video solutions, and an in-browser code editor. This repository is automatically populated with your accepted (or all) solutions using the **GitHub Sync** feature.
